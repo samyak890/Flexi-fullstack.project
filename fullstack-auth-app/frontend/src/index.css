@@ -1,0 +1,68 @@
+:root {
+  --bg-gradient: radial-gradient(circle at 20% 20%, #eef2ff, #cbd5e1 60%, #94a3b8 120%);
+  --surface: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --radius-lg: 1.25rem;
+  --radius-md: 0.75rem;
+  --primary-start: #667eea;
+  --primary-end: #5a67d8;
+  --focus-ring: 0 0 0 3px rgba(102,126,234,0.35);
+  font-family: 'Inter', system-ui, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--primary-start); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+button {
+  font-family: inherit;
+  border: none;
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg,var(--primary-start),var(--primary-end));
+  color: #fff;
+  padding: 0.75rem 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(90,103,216,0.3);
+  transition: transform .15s, box-shadow .15s;
+}
+button:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(90,103,216,0.35); }
+button:active { transform: translateY(0); }
+button:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 0.75rem 0.9rem;
+  background:#f8fafc;
+  font-size:0.95rem;
+  transition:border-color .2s, background .2s;
+}
+input:focus, select:focus, textarea:focus { outline:none; background:#fff; border-color: var(--primary-start); box-shadow: var(--focus-ring); }
+
+form .inline { display:flex; gap:0.75rem; }
+
+.container-narrow { max-width: 900px; margin: 0 auto; padding: 1.5rem 1.25rem; }
+.surface { background: var(--surface); border-radius: var(--radius-lg); padding:2rem 1.75rem; box-shadow:0 8px 32px rgba(30,41,59,0.12); backdrop-filter: blur(4px); }
+
+.grid { display:grid; gap:1.25rem; }
+
+h1,h2,h3 { font-weight:600; line-height:1.2; margin:0; }
+p { line-height:1.55; }
+
+.fade-in { animation: fade .5s ease; }
+@keyframes fade { from { opacity:0; transform: translateY(6px);} to { opacity:1; transform: translateY(0);} }
+
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }

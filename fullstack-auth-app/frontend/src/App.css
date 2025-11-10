@@ -1,0 +1,73 @@
+
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+}
+
+#root {
+  max-width: 400px;
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  text-align: center;
+}
+
+h2 {
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+input {
+  padding: 0.9rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.7rem;
+  font-size: 1rem;
+  background: #f7fafc;
+  transition: border 0.2s;
+}
+input:focus {
+  border: 1.5px solid #3182ce;
+  outline: none;
+  background: #fff;
+}
+
+button {
+  padding: 0.9rem 1rem;
+  background: linear-gradient(90deg, #667eea 0%, #5a67d8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 0.7rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+button:hover {
+  background: linear-gradient(90deg, #5a67d8 0%, #667eea 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.error {
+  color: #e53e3e;
+  margin-top: 0.5rem;
+  font-size: 0.98rem;
+}
+
+.logout-btn {
+  margin-top: 1.5rem;
+  background: #e53e3e;
+  background: linear-gradient(90deg, #e53e3e 0%, #f56565 100%);
+}
+.logout-btn:hover {
+  background: linear-gradient(90deg, #f56565 0%, #e53e3e 100%);
+}
